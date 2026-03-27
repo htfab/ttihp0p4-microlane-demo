@@ -1,0 +1,7 @@
+{
+  "FLOW_NAME": "microlane",
+  "FLOW_VERSION": "0.1.0",
+  "PDK": "ihp-sg13cmos5l",
+  "PDK_SOURCE": "IHP-Open-PDK",
+  "PDK_VERSION": "0000000000000000000000000000000000000000"
+}
